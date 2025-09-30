@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int main() {
+    float discount,sell_price,buying_price,mrp,profit,loss;
+    printf("enter the discount:");
+    scanf("%f",&discount);
+    printf("enter the buying_price:");
+    scanf("%f",&buying_price);
+   printf("enter the mrp");
+   scanf("%f",&mrp);
+   
+   printf("the sell_price is:%f",sell_price=mrp
+   -(discount*mrp)/100);
+   
+    if (sell_price>buying_price)
+    {
+        printf("\nprofit");
+    }
+    else if (sell_price<buying_price)
+    {
+        printf("\nloss");
+    }
+    else {
+        printf("no profit no loss");
+    }
+   printf("the profit is:%f",profit=sell_price-buying_price);
+   printf("the loss is:%f",loss=buying_price-sell_price);
+   
+   if (profit>5000)
+   {
+       printf("\n affordable");
+   
+   }
+   else if (profit<5000)
+   {
+       printf("\n unaffordable");
+   }
+   return 0;
+}
